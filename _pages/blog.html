@@ -2,12 +2,16 @@
 layout: posts
 title:  "Blog"
 permalink: /blog/
+classes: wide
 ---
-<!-- <h1>{{ page.title }}</h1>
-<ul class="posts">
 
-  {% for post in site.posts %}
-    <li><span>{{ post.date | date_to_string }}</span> &raquo; <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
-  {% endfor %}
-    
-</ul> -->
+<p>These posts follow one line of research: starting from learned variational data assimilation (4DVarNet), I have progressively replaced its black-box ingredients by stochastic physics, then reread it as a generative model whose generation time is the physical time of the solver. The next step, <strong>Physical Generator Matching</strong>, brings the three strands together: a cascade of physical stochastic dynamics, conditioned on observations and learned the machine-learning way, scalable to the Earth system.</p>
+
+<figure>
+  <img src="{{ site.url }}{{ site.baseurl }}/assets/images/blog/timeline_unification.svg" alt="Timeline from 4DVarNet to 4DVarNet-SPDE, Pairwise Consistency Models and Physical Generator Matching, with the three strands of variational data assimilation, stochastic physics and generative AI converging">
+  <figcaption>Three strands (variational data assimilation, stochastic physics, generative AI) converge step by step. Read the series in order:
+    <a href="{% post_url 2023-04-19-4dvarnet-ssh %}">4DVarNet (2023)</a> →
+    <a href="{% post_url 2025-12-01-test %}">4DVarNet-SPDE (2025)</a> →
+    <a href="{% post_url 2027-01-01-pairwise-consistency-models %}">Pairwise Consistency Models (ICLR 2027)</a> →
+    Physical Generator Matching (in preparation).</figcaption>
+</figure>

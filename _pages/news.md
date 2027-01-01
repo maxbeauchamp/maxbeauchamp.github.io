@@ -1,8 +1,9 @@
-**2025**. *Fast and scalable Air Quality neural emulator for high-resolution predictions on very large domains*. <span style="color:blue">Maxime Beauchamp.</span>, Vincent Lécluse, Nicolas Thorr, Anas Oubida, Charles Schillinger, Florent Vasbien, Jérôme Le Paih. Submitted to JGRL.
+**2027**. *Pairwise Consistency Models for Bayesian Transport and Variational Data Assimilation* accepted at **ICLR 2027**. <span style="color:blue">Beauchamp M.</span>, Fablet R., de Nailly P., Singha S., Wulf T., Le Guillouzic M., Bessagnet B. and Chapron B. See the [blog post]({% post_url 2027-01-01-pairwise-consistency-models %}).
 
-**2025**. *Enhancing Air Quality simulations with neural downscaling architectures*. <span style="color:blue">Beauchamp M.</span>, Bessagnet B., Pisoni E., Rey Pommier A., De Meij A. and Thunis P. Atmospheric Sciences Letters., https://doi.org/10.1002/asl.70003
+**2026**. Joined the <a href="https://www.cmcc.it/">CMCC Foundation</a> (Bologna) as a research scientist, Earth System Modelling and Data Assimilation division; task leader in the Horizon Europe project EarthGenerator and the ESA project COMET.
 
-**2025**. *Multiscale neural assimilation scheme for learning Near-Real-Time Level 4 SST products from satellite observations*. <span style="color:blue">Beauchamp M..</span>, Karagali I., Gacitúa G., Høyer J.L., Ballarotta M. and Fablet R. Nature Scientific Report, https://doi.org/10.1038/s41598-025-23682-9
+**2026**. *Subsurface hydrographic precursors capture AMOC change in climate models*. Devilliers M., <span style="color:blue">Beauchamp M.</span>, Klejnstrup F.H., Christiansen B., Karoff C. and Knudsen M.F. Nature Communications, under revision (second round).
 
-**2025**. *Neural variational Data Assimilation with Uncertainty Quantification using SPDE priors*. <span style="color:blue">Beauchamp M.</span>, Fablet R., Benaı̈chouche S., Tandeo P. and Desassis N. Artificial Intelligence for the Earth Systems. American Meteorological Society. https://doi.org/10.1175/AIES-D-24-0060.1
+**2026**. *Learning Multiscale Arctic Sea-Ice Dynamics from Heterogeneous Satellite Observations*. <span style="color:blue">Beauchamp M.</span>, de Nailly P., Le Guillouzic M., Le Flohic P., Singha S., Rasmussen T.A.S., Sievers I., Høyer J.L. and Fablet R. Submitted to Artificial Intelligence for the Earth Systems.
 
+**2026**. *Fast and Scalable Air Quality Neural Emulator for High-Resolution Predictions on Very Large Domains*. <span style="color:blue">Beauchamp M.</span>, Lécluse V., Thorr N., Oubida A., Schillinger C., Vasbien F. and Le Paih J. Journal of Geophysical Research: Machine Learning and Computation, https://doi.org/10.1029/2025JH000915

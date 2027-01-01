@@ -1,13 +1,14 @@
-**Since 2026.** <span style="color:blue">*Research scientist*</span>, CMCC Foundation, Bologna
+**Since 2026.** <span style="color:blue">*Research scientist*</span>, CMCC Foundation (Centro Euro-Mediterraneo sui Cambiamenti Climatici), Earth System Modelling and Data Assimilation division, Bologna (Italy)
 
-**Since 2024.** <span style="color:blue">*Research scientist*</span>, Danisk Meteorological Institute, Copenhague
+**Since 2024.** <span style="color:blue">*Associate researcher*</span>, IMT Atlantique, Lab-STICC (UMR CNRS 6285) and Odyssey team, Brest (France)
 
-**Since 2019.** <span style="color:blue">Postdoctoral researcher*</span>, Institut Mines-Télécom Atlantique, MEE department and & LAB-STICC
-TOMS team & Odyssey, Brest
+**2024-2026.** <span style="color:blue">*Research scientist*</span>, Danish Meteorological Institute (DMI), Copenhagen (Denmark)
 
-**Since 2019.** <span style="color:blue">*Lecturer*</span>. Centre National des Arts et Métiers (CNAM), Paris
+**2020-2024.** <span style="color:blue">*Postdoctoral researcher*</span>, IMT Atlantique, MEE department, Lab-STICC and Odyssey team, Brest (France)
 
-**Since 2019.** Self-employed as a <span style="color:blue">*scientific consultant*</span>.
+**Since 2019.** <span style="color:blue">*Lecturer*</span>, Conservatoire National des Arts et Métiers (CNAM), Paris
+
+**2019-2020.** Self-employed as a <span style="color:blue">*scientific consultant*</span>
 
 **2017-2018.** <span style="color:blue">*Research Engineer*</span> in the Data Assimilation Group, Nansen Environmental and Remote Sensing Center (NERSC), Bergen (Norway)
 

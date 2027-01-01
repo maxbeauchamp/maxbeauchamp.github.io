@@ -1,3 +1,10 @@
+* Physical generative AI and data assimilation (see the [blog](/blog/))
+
+<figure>
+  <img src="{{ site.url }}/assets/images/blog/timeline_unification.svg" width="700">
+  <figcaption>From learned variational assimilation to physical generative AI</figcaption>
+</figure>
+
 * Data-driven data assimilation  
 
 <figure>
