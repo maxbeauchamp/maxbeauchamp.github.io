@@ -8,7 +8,7 @@
 
 **Since 2019.** <span style="color:blue">*Lecturer*</span>, Conservatoire National des Arts et Métiers (CNAM), Paris
 
-**2019-2020.** Self-employed as a <span style="color:blue">*scientific consultant*</span>
+**Since 2019.** Self-employed as a <span style="color:blue">*scientific consultant*</span>
 
 **2017-2018.** <span style="color:blue">*Research Engineer*</span> in the Data Assimilation Group, Nansen Environmental and Remote Sensing Center (NERSC), Bergen (Norway)
 
