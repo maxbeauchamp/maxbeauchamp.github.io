@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334"/>
+    </marker>
+    <marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a60a6"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="420" fill="#ffffff"/>
+
+  <!-- inputs -->
+  <rect x="20" y="60" width="200" height="90" rx="10" fill="#eef2f7" stroke="#8a9bb3"/>
+  <text x="120" y="92" text-anchor="middle" font-size="17" font-weight="bold" fill="#223">Observations y</text>
+  <text x="120" y="116" text-anchor="middle" font-size="14" fill="#334">sparse along-track altimetry</text>
+  <text x="120" y="136" text-anchor="middle" font-size="14" fill="#334">(nadir, SWOT), mask Ω</text>
+
+  <rect x="20" y="230" width="200" height="90" rx="10" fill="#eef2f7" stroke="#8a9bb3"/>
+  <text x="120" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#223">First guess x(0)</text>
+  <text x="120" y="286" text-anchor="middle" font-size="14" fill="#334">operational OI map</text>
+  <text x="120" y="306" text-anchor="middle" font-size="14" fill="#334">(coarse component)</text>
+
+  <!-- variational cost -->
+  <rect x="290" y="40" width="330" height="130" rx="12" fill="#fdf3e3" stroke="#d39a3c" stroke-width="1.5"/>
+  <text x="455" y="70" text-anchor="middle" font-size="17" font-weight="bold" fill="#7a4a06">Learned variational cost</text>
+  <text x="455" y="108" text-anchor="middle" font-size="18" fill="#222" font-style="italic">J(x) = ‖ y − H·x ‖² on Ω  +  λ ‖ x − Φ(x) ‖²</text>
+  <text x="455" y="140" text-anchor="middle" font-size="14" fill="#555">Φ: trainable prior (residual CNN, ≈0.5 M parameters)</text>
+
+  <!-- solver loop -->
+  <rect x="290" y="220" width="330" height="130" rx="12" fill="#e6f0fa" stroke="#1a60a6" stroke-width="1.5"/>
+  <text x="455" y="250" text-anchor="middle" font-size="17" font-weight="bold" fill="#0d3d70">Learned gradient solver Γ</text>
+  <text x="455" y="288" text-anchor="middle" font-size="18" fill="#222" font-style="italic">x(k+1) = x(k) − Γ( grad J(x(k)) )</text>
+  <text x="455" y="320" text-anchor="middle" font-size="14" fill="#555">Γ: convolutional LSTM, 5 unrolled iterations</text>
+
+  <!-- arrows in -->
+  <path d="M220,105 L285,105" stroke="#334" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+  <path d="M220,275 L285,275" stroke="#334" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+  <!-- loop -->
+  <path d="M400,170 L400,215" stroke="#1a60a6" stroke-width="2.5" fill="none" marker-end="url(#arb)"/>
+  <text x="392" y="198" text-anchor="end" font-size="14" fill="#1a60a6">grad J (autodiff)</text>
+  <path d="M510,218 L510,174" stroke="#1a60a6" stroke-width="2.5" fill="none" marker-end="url(#arb)"/>
+  <text x="518" y="198" font-size="14" fill="#1a60a6">x(k+1)</text>
+
+  <!-- output -->
+  <rect x="690" y="220" width="180" height="130" rx="12" fill="#e9f5ea" stroke="#4d9a57" stroke-width="1.5"/>
+  <text x="780" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#225a2b">Reconstruction</text>
+  <text x="780" y="290" text-anchor="middle" font-size="18" fill="#222" font-style="italic">x* = x(K)</text>
+  <text x="780" y="318" text-anchor="middle" font-size="14" fill="#555">gap-free SSH</text>
+  <path d="M620,335 L685,335" stroke="#334" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+
+  <!-- training -->
+  <rect x="690" y="40" width="390" height="130" rx="12" fill="#f4f0fa" stroke="#7e5aa8" stroke-width="1.5"/>
+  <text x="885" y="70" text-anchor="middle" font-size="17" font-weight="bold" fill="#4b2a75">End-to-end training</text>
+  <text x="885" y="106" text-anchor="middle" font-size="17" fill="#222" font-style="italic">min over (Φ, Γ):  ‖ x* − truth ‖² + gradient terms</text>
+  <text x="885" y="140" text-anchor="middle" font-size="14" fill="#555">prior and solver learned jointly (OSSE: NATL60)</text>
+  <path d="M800,215 L800,175" stroke="#7e5aa8" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#ar)"/>
+
+  <text x="550" y="395" text-anchor="middle" font-size="15" fill="#444" font-style="italic">A 4D-Var-like minimisation whose prior and optimiser are neural networks, learned from data</text>
+</svg>

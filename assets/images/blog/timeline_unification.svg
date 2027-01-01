@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#445"/>
+    </marker>
+    <marker id="art" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a60a6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="640" fill="#ffffff"/>
+
+  <text x="600" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1d2b3a">From learned variational assimilation to physical generative AI</text>
+
+  <!-- three strands -->
+  <g font-size="14">
+    <rect x="20" y="70" width="190" height="58" rx="8" fill="#fdf3e3" stroke="#d39a3c"/>
+    <text x="115" y="94" text-anchor="middle" font-weight="bold" fill="#7a4a06">Variational DA</text>
+    <text x="115" y="114" text-anchor="middle" fill="#555">4D-Var, learned solvers</text>
+
+    <rect x="20" y="150" width="190" height="58" rx="8" fill="#e9f5ea" stroke="#4d9a57"/>
+    <text x="115" y="174" text-anchor="middle" font-weight="bold" fill="#225a2b">Stochastic physics</text>
+    <text x="115" y="194" text-anchor="middle" fill="#555">SPDE / GP, transport noise</text>
+
+    <rect x="20" y="230" width="190" height="58" rx="8" fill="#f4f0fa" stroke="#7e5aa8"/>
+    <text x="115" y="254" text-anchor="middle" font-weight="bold" fill="#4b2a75">Generative AI</text>
+    <text x="115" y="274" text-anchor="middle" fill="#555">diffusion, flow, consistency</text>
+  </g>
+
+  <!-- strand lines -->
+  <path d="M210,99 C 260,99 270,180 300,330" stroke="#d39a3c" stroke-width="3" fill="none" opacity="0.8"/>
+  <path d="M210,99 C 480,99 520,250 560,330" stroke="#d39a3c" stroke-width="3" fill="none" opacity="0.5"/>
+  <path d="M210,179 C 470,179 520,240 560,330" stroke="#4d9a57" stroke-width="3" fill="none" opacity="0.8"/>
+  <path d="M210,99 C 700,99 790,250 820,330" stroke="#d39a3c" stroke-width="3" fill="none" opacity="0.35"/>
+  <path d="M210,259 C 700,259 780,280 820,330" stroke="#7e5aa8" stroke-width="3" fill="none" opacity="0.8"/>
+  <path d="M210,179 C 900,150 1040,250 1080,330" stroke="#4d9a57" stroke-width="3" fill="none" opacity="0.35"/>
+  <path d="M210,259 C 900,230 1040,270 1080,330" stroke="#7e5aa8" stroke-width="3" fill="none" opacity="0.35"/>
+  <path d="M210,99 C 950,70 1050,240 1080,330" stroke="#d39a3c" stroke-width="3" fill="none" opacity="0.25"/>
+
+  <!-- time axis -->
+  <line x1="200" y1="360" x2="1170" y2="360" stroke="#1a60a6" stroke-width="3" marker-end="url(#art)"/>
+  <g font-size="15" font-weight="bold" fill="#1a60a6" text-anchor="middle">
+    <text x="300" y="388">2021–2023</text>
+    <text x="560" y="388">2025</text>
+    <text x="820" y="388">2026–2027</text>
+    <text x="1080" y="388">next</text>
+  </g>
+
+  <!-- milestones -->
+  <g>
+    <circle cx="300" cy="330" r="14" fill="#d39a3c"/>
+    <circle cx="560" cy="330" r="14" fill="#4d9a57"/>
+    <circle cx="820" cy="330" r="14" fill="#7e5aa8"/>
+    <circle cx="1080" cy="330" r="16" fill="#c0392b"/>
+  </g>
+
+  <g font-size="13.5" fill="#333">
+    <rect x="195" y="405" width="210" height="205" rx="10" fill="#fdf3e3" stroke="#d39a3c"/>
+    <text x="300" y="430" text-anchor="middle" font-size="16" font-weight="bold" fill="#7a4a06">4DVarNet</text>
+    <text x="300" y="449" text-anchor="middle" font-size="12.5" fill="#7a4a06" font-style="italic">GMD 2023</text>
+    <text x="210" y="476">• 4D-Var cost with a</text>
+    <text x="222" y="494">learned prior Φ</text>
+    <text x="210" y="516">• learned gradient solver</text>
+    <text x="210" y="538">• end-to-end, one estimate</text>
+    <text x="210" y="560">• prior = black-box CNN</text>
+    <text x="300" y="594" text-anchor="middle" font-size="12.5" fill="#666">−30 to −60 % error vs OI</text>
+
+    <rect x="455" y="405" width="210" height="205" rx="10" fill="#e9f5ea" stroke="#4d9a57"/>
+    <text x="560" y="430" text-anchor="middle" font-size="16" font-weight="bold" fill="#225a2b">4DVarNet-SPDE</text>
+    <text x="560" y="449" text-anchor="middle" font-size="12.5" fill="#225a2b" font-style="italic">AIES 2025</text>
+    <text x="470" y="476">• prior = SPDE</text>
+    <text x="482" y="494">(advection–diffusion)</text>
+    <text x="470" y="516">• interpretable, learned</text>
+    <text x="482" y="534">physical parameters</text>
+    <text x="470" y="556">• conditional ensembles</text>
+    <text x="470" y="578">• generative reading</text>
+    <text x="482" y="596">of the solver</text>
+
+    <rect x="715" y="405" width="210" height="205" rx="10" fill="#f4f0fa" stroke="#7e5aa8"/>
+    <text x="820" y="430" text-anchor="middle" font-size="16" font-weight="bold" fill="#4b2a75">Pairwise CMs</text>
+    <text x="820" y="449" text-anchor="middle" font-size="12.5" fill="#4b2a75" font-style="italic">ICLR 2027</text>
+    <text x="730" y="476">• diffusion and 4D-Var as</text>
+    <text x="742" y="494">one transport problem</text>
+    <text x="730" y="516">• few-step jumps, ensembles</text>
+    <text x="730" y="538">• teacher-free (VarCM)</text>
+    <text x="730" y="560">• solver time =</text>
+    <text x="742" y="578">physical time (DynVarCM)</text>
+
+    <rect x="975" y="405" width="210" height="205" rx="10" fill="#fbeceb" stroke="#c0392b" stroke-width="1.8"/>
+    <text x="1080" y="430" text-anchor="middle" font-size="16" font-weight="bold" fill="#8e2418">Physical Generator</text>
+    <text x="1080" y="449" text-anchor="middle" font-size="16" font-weight="bold" fill="#8e2418">Matching</text>
+    <text x="1080" y="468" text-anchor="middle" font-size="12.5" fill="#8e2418" font-style="italic">in preparation</text>
+    <text x="990" y="494">• generator = physical SDE</text>
+    <text x="1002" y="512">+ neural closure</text>
+    <text x="990" y="534">• cascade of scales,</text>
+    <text x="1002" y="552">nested HEALPix grids</text>
+    <text x="990" y="574">• non-Gaussian members</text>
+    <text x="990" y="596">• Earth-system scale</text>
+  </g>
+
+  <!-- arrows between milestones -->
+  <g stroke="#445" stroke-width="2" fill="none">
+    <path d="M405,505 L450,505" marker-end="url(#ar)"/>
+    <path d="M665,505 L710,505" marker-end="url(#ar)"/>
+    <path d="M925,505 L970,505" marker-end="url(#ar)"/>
+  </g>
+</svg>

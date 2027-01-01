@@ -6,9 +6,17 @@ header:
     overlay_image: /assets/images/back.png
 ---
 
+## Accepted and under review
+
+**2027**. *Pairwise Consistency Models for Bayesian Transport and Variational Data Assimilation*. <span style="color:blue">Beauchamp M.</span>, Fablet R., de Nailly P., Singha S., Wulf T., Le Guillouzic M., Bessagnet B. and Chapron B. International Conference on Learning Representations (ICLR 2027), accepted.
+
+**2026**. *Subsurface hydrographic precursors capture AMOC change in climate models*. Devilliers M., <span style="color:blue">Beauchamp M.</span>, Klejnstrup F.H., Christiansen B., Karoff C. and Knudsen M.F. Nature Communications, under revision (second round of review).
+
+**2026**. *Learning Multiscale Arctic Sea-Ice Dynamics from Heterogeneous Satellite Observations*. <span style="color:blue">Beauchamp M.</span>, de Nailly P., Le Guillouzic M., Le Flohic P., Singha S., Rasmussen T.A.S., Sievers I., Høyer J.L. and Fablet R. Submitted to Artificial Intelligence for the Earth Systems (AMS).
+
 ## Peer-reviewed publications
 
-**2025**. *Fast and scalable Air Quality neural emulator for high-resolution predictions on very large domains*. <span style="color:blue">Maxime Beauchamp.</span>, Vincent Lécluse, Nicolas Thorr, Anas Oubida, Charles Schillinger, Florent Vasbien, Jérôme Le Paih. Submitted to JGRL.
+**2026**. *Fast and Scalable Air Quality Neural Emulator for High-Resolution Predictions on Very Large Domains*. <span style="color:blue">Beauchamp M.</span>, Lécluse V., Thorr N., Oubida A., Schillinger C., Vasbien F. and Le Paih J. Journal of Geophysical Research: Machine Learning and Computation, https://doi.org/10.1029/2025JH000915
 
 **2025**. *Enhancing Air Quality simulations with neural downscaling architectures*. <span style="color:blue">Beauchamp M.</span>, Bessagnet B., Pisoni E., Rey Pommier A., De Meij A. and Thunis P. Atmospheric Sciences Letters., https://doi.org/10.1002/asl.70003
 
